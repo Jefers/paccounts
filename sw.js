@@ -1,5 +1,5 @@
 /* PAccounts service worker — offline app shell. Bump CACHE when files change. */
-const CACHE = 'paccounts-v1';
+const CACHE = 'paccounts-v2';
 const ASSETS = [
   './',
   './index.html',

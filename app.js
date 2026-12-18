@@ -928,7 +928,7 @@
       '<div class="grab"></div>' +
       '<div class="sheet-head"><b>' + (existing ? 'Edit account' : 'New account') + '</b>' +
         '<button type="button" class="linkbtn" data-action="close-sheet">Close</button></div>' +
-      '<label class="rowfield"><span class="k">Name</span><input id="fName" autocomplete="off" placeholder="e.g. Lloyds" value="' + esc(a.name) + '"></label>' +
+      '<label class="rowfield"><span class="k">Name</span><input id="fName" autocomplete="off" placeholder="Account name" value="' + esc(a.name) + '"></label>' +
       '<label class="rowfield"><span class="k">Type</span><select id="fType">' + typeOpts + '</select></label>' +
       '<label class="amountfield"><span>\u00a3</span><input id="fCurrent" inputmode="decimal" autocomplete="off" placeholder="0.00" value="' +
         (existing ? fmtPlain(a.current) : '') + '"></label>' +
